@@ -24,11 +24,11 @@ body {
     background-image:
         linear-gradient(rgba(20, 30, 20, 0.65),
             rgba(20, 30, 20, 0.25)),
-        url("https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/eyugrst07gs5uiwhfumh");
+        url("https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/nuc08hgbhwb5spnhzldh");
 
     background-size: cover;
     background-position: center;
-    /* background-repeat: no-repeat; */
+    background-repeat: no-repeat;
 
     display: flex;
     justify-content: space-between;
