@@ -1,0 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #080c09;
+    color: white;
+}
+
+.navbar {
+
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 18px 5px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+}
+.logo-box {
+
+    width: 150px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+}
+
+
+.logo-box img {
+    width: 135px;
+    height: auto;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    gap: 38px;
+    list-style: none;
+
+}
+
+
+.nav-links a {
+    color: #e9e9e9;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+
+.nav-links a:hover {
+    color: #c7ff27;
+}
+
+.join-button {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 18px;
+
+    background: #c7ff27;
+
+    color: #10150d;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+
+}
+.join-button span {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #10150d;
+    color: #c7ff27;
+
+}
+.join-button:hover {
+    transform: translateY(-3px);
+    background: #d9ff70;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #201e1e;
+    margin: 0;
+}
+
+.contact-section {
+    background-color: #201e1e;
+    color: white;
+    width: 90%;
+    max-width: 1200px;
+    min-height: 610px;
+    margin: 40px auto;
+    padding: 100px 7%;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Left Side */
+
+.left {
+    width: 50%;
+}
+
+.left h1 {
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 45px;
+    letter-spacing: 1px;
+}
+
+.left h1 span {
+    color: #222;
+    text-shadow: 1px 1px white, -1px -1px white;
+}
+
+.contact {
+    margin-bottom: 25px;
+}
+
+.contact p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.contact a {
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.icon {
+    color: #ffff00;
+    font-size: 35px;
+    margin-right: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    background-color: #ffff00;
+    color: #222;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+/* Right*/
+
+.right {
+    width: 50%;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+p small {
+    font-size: 10px;
+    font-weight: normal;
+}
+
+input {
+    width: 100%;
+    height: 35px;
+    border: none;
+    border-radius: 25px;
+    background-color: #f5f1df;
+    padding: 10px 15px;
+    margin-bottom: 17px;
+    outline: none;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 17px;
+}
+
+.services span {
+    background-color: #f5f1df;
+    color: #222;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.textarea {
+    width: 100%;
+    height: 70px;
+}
+
+.textarea textarea {
+    width: 100%;
+    height: 100%;                       
+    background-color: #f5f1df;
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 15px;
+    outline: none;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 30px;
+    background-color: #ffff00;
+    color: #222;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top:60px;
+}
+
+
+button:hover {
+    background-color: #e5e500;
+}
+
+@media screen and (max-width: 768px) {
+
+    .contact-section {
+        width: 95%;
+        padding: 40px 25px;
+        margin: 20px auto;
+        min-height: auto;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .left h1 {
+        font-size: 45px;
+        margin-bottom: 40px;
+    }
+
+    .form {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .textarea {
+        width: 100%;
+    }
+
+    .textarea textarea {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+
+
+/* MOBILE */
+@media screen and (max-width: 480px) {
+
+    .contact-section {
+        width: 100%;
+        padding: 30px 18px;
+        margin: 0 auto;
+    }
+
+    .container {
+        gap: 30px;
+    }
+
+    .left h1 {
+        font-size: 36px;
+    }
+
+    .contact p {
+        font-size: 13px;
+    }
+
+    .icon {
+        font-size: 27px;
+    }
+
+    .social-icons a {
+        width: 35px;
+        height: 35px;
+    }
+
+    .right,
+    .form {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+        height: 38px;
+    }
+
+    .services {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .services span {
+        font-size: 9px;
+    }
+
+    .textarea {
+        width: 100%;
+        height: 80px;
+    }
+
+    .textarea textarea {
+        width: 100%;
+        height: 100%;
+    }
+
+    button {
+        width: 100%;
+        height: 42px;
+        margin-top: 15px;
+    }
+}
+
+
