@@ -51,7 +51,7 @@ body {
 
     justify-content: space-between;
 
-    /* border-bottom: 1px solid rgba(255, 255, 255, 0.12); */
+    
 
 }
 .logo-box {
@@ -851,7 +851,7 @@ background-size: 110% 110%;
         flex-wrap: wrap;
     }
 }
-/* ================= FOOTER ================= */
+/*  FOOTER  */
 
 .site-footer {
     background: #050805;
@@ -873,7 +873,7 @@ background-size: 110% 110%;
 }
 
 
-/* ================= ABOUT ================= */
+/* About */
 
 .footer-about {
     max-width: 300px;
@@ -896,33 +896,7 @@ background-size: 110% 110%;
 }
 
 
-/* ================= QUICK LINKS ================= */
-/* 
-.footer-links {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.footer-links h3,
-.footer-social h3 {
-    color: #c7ff27;
-    font-size: 13px;
-    margin-bottom: 8px;
-}
-
-.footer-links a {
-    color: #999;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-.footer-links a:hover {
-    color: #c7ff27;
-} */
-
-
-/* ================= FOLLOW US ================= */
+/*Follow us */
 
 .footer-social p {
     color: #777;
@@ -961,34 +935,7 @@ background-size: 110% 110%;
     transform: translateY(-4px);
 }
 
-
-/* ================= BOTTOM ================= */
-
-/* .footer-bottom {
-    max-width: 1100px;
-    margin: 40px auto 0;
-
-    padding-top: 20px;
-
-    border-top: 1px solid #222820;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.footer-bottom p {
-    color: #666;
-    font-size: 12px;
-}
-
-.footer-bottom p:last-child {
-    color: #c7ff27;
-    letter-spacing: 1px; */
-
-
-
-/* ================= TABLET ================= */
+/* Tablet*/
 
 @media (max-width: 1000px) {
 
@@ -999,7 +946,7 @@ background-size: 110% 110%;
 }
 
 
-/* ================= MOBILE ================= */
+/* Mobile */
 
 @media (max-width: 700px) {
 
