@@ -1,0 +1,631 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+.banner-card {
+    box-sizing: border-box;
+    height:200px;
+    margin: 15px;
+    padding: 24px;
+    background-color: #080b08;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(8, 11, 8, 0.15) 0%,
+            rgba(8, 11, 8, 0.35) 45%,
+            rgba(8, 11, 8, 0.85) 82%,
+            #080b08 100%
+        ),
+        url("https://res.cloudinary.com/hgrjdinh/image/upload/f_auto/q_auto/anastase-maragos-9dzWZQWZMdE-unsplash.jpg");
+    background-size: cover;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    border-radius: 18px;
+    color: #ffffff;
+
+}
+
+.banner-content {
+    max-width: 560px;
+}
+
+.banner-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #a3e635;
+    margin-bottom: 8px;
+    font-family:Roboto;
+    font-size:35px;
+    font-weight:Bold;
+}
+
+.banner-title {
+    font-size: 18px;
+    line-height: 1.15;
+    margin-bottom: 10px;
+    font-weight:bold;
+    font-family:Roboto;
+}
+
+.banner-subtitle{
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 20px;
+    font-weight:bold;
+    font-family:Roboto;
+}
+
+.banner-button {
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #080b08;
+    background-color: #a3e635;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+    font-family:Roboto;
+    font-weight:bold;
+}
+
+.banner-cta:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+}
+
+.banner-cta:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+@media screen and (min-width: 768px) {
+    .banner-card {
+        min-height: 70vh;
+        padding: 40px;
+        align-items: center;
+    }
+}
+
+.training-session {
+    text-align: center;
+    top: 0;
+    margin: 15px;
+    padding: 10px;
+    font-family: Roboto;
+    font-size:15px;
+    color: #9ACD32;
+    box-sizing: border-box;
+
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin: 25px;
+    font-size:35px;
+    vertical-align: middle;
+}
+
+.workout-session {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    padding: 15px;
+    gap: 25px;
+    box-sizing:border-box;
+} 
+
+.workout-session > div {
+    height: 265px;
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    box-sizing:border-box;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+.cardio-image {
+    width: 100%;
+    height:265px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    background-image: url("https://i.pinimg.com/736x/14/41/f2/1441f213b112b97d62bca12f6e6a0def.jpg");
+    background-repeat: no-repeat;
+    background-size:contain;
+    background-position:center;
+    padding: 20px;
+}
+
+.cardio-text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    font-family: Roboto;
+    font-size: 20px;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.cardio-para {
+    font-family: Roboto;
+    font-weight:900;
+    text-align: left;
+    font-size: 15px;
+    color: #9ACD32;
+}
+
+.cardio-button {
+    background-color: #000000;
+    color: #9ACD32;
+    padding: 12px;
+    border-width: 1px;
+    border-radius: 15px;
+    font-size: 16px;
+    font-family: Roboto;
+    gap: 20px;
+}
+
+.strength-image {
+    background-image: url("https://images.unsplash.com/photo-1605296867724-fa87a8ef53fd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    height: 265px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 25px;
+    padding: 15px;
+    border-radius:15px;
+    background-position:center;
+}
+
+.strength-text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    font-family: Roboto;
+    font-size: 20px;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.strength-para {
+    color: #9ACD32;
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight:bold;
+}
+
+.strength-button {
+    text-align: left;
+    background-color:#000000;
+    color: #9ACD32;
+    padding: 12px;
+    border-width: 1px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-family: Roboto;
+    gap: 20px;
+
+}
+
+.yoga-image {
+    background-image: url("https://i.pinimg.com/736x/cf/64/91/cf6491a140cacd923c238bcb2e83a13f.jpg");
+    background-size: cover;
+    height: 265px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 25px;
+    padding: 15px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    position: relative;
+
+}
+
+.yoga-text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    font-family: Roboto;
+    font-weight:Bold;
+    font-size: 24px;
+    color: #ffffff;
+    padding: 15x;
+
+   
+}
+
+
+.yoga-para {
+    color: #9ACD32;
+    font-family: Roboto;
+    font-size:18px;
+    font-weight: bold;
+
+}
+
+.yoga-button {
+    text-align: left;
+    background-color: #000000;
+    color: #9ACD32;
+    padding: 12px;
+    border-width: 1px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family:Roboto;
+    gap: 20px;
+
+}
+
+.crossfit-image {
+    background-image: url("https://media.gettyimages.com/id/638555932/photo/man-ready-to-exercise-with-kettle-bell.jpg?s=612x612&w=0&k=20&c=P-a8v4vu5Cyxcon-wJGmVt0hXeBN2JTB7JN4b4uek3w=");
+    background-size: cover;
+    height: 265px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 25px;
+    padding:20px;
+    gap:10px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    position: relative;
+}
+
+.crossfit-text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    font-family: Roboto;
+    font-weight:Bold;
+    font-size: 22px;
+    color: #ffffff;
+    padding: 10px;
+
+}
+
+.crossfit-para {
+    color: #9ACD32;
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight:bold;
+}
+
+.crossfit-button {
+    text-align: left;
+    background-color: #000000;
+    color: #9ACD32;
+    padding: 12px;
+    border-width: 1px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Roboto;
+    gap: 20px;
+
+}
+
+.boxing-image {
+    background-image: url("https://i.pinimg.com/736x/79/a2/91/79a291b837a367736e1374309dd90aeb.jpg");
+    background-size: cover;
+    height: 265px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 25px;
+    padding: 15px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    position: relative;
+}
+
+.boxing-text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    font-family:Roboto;
+    font-size: 22px;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.boxing-para {
+    color: #9ACD32;
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight:bold;
+}
+
+.boxing-button {
+    text-align: left;
+    background-color: #000000;
+    color:#9ACD32;
+    padding: 12px;
+    border-width: 1px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Roboto;
+    gap: 20px;
+}
+.hiit-image{
+    background-image: url("https://plus.unsplash.com/premium_photo-1682096753944-875d4f37c8d4?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    height: 265px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 25px;
+    padding: 15px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    position: relative;
+}
+.hiit-text{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    font-family:Roboto;
+    font-weight:Bold;
+    font-size: 22px;
+    color: #ffffff;
+    padding: 10px;
+}
+.hiit-para{
+    color: #9ACD32;
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight:bold;
+
+}
+.hiit-button{
+    text-align: left;
+    background-color:#000000;
+    color: #9ACD32;
+    padding: 12px;
+    border-width: 1px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Roboto;
+    gap: 20px;
+
+}
+
+.cardio-button,
+.strength-button,
+.yoga-button,
+.crossfit-button,
+.boxing-button,
+.hiit-button
+{
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+
+}
+
+.cardio-button:hover,
+.strength-button:hover,
+.yoga-button:hover,
+.crossfit-button:hover,
+.boxing-button:hover,
+.hiit-button:hover,
+.button:hover,
+.banner-button:hover
+{
+    background-color: #9ACD32;
+    color: #000000;
+    transform: scale(1.05);
+}
+.cardio-image,
+.strength-image,
+.yoga-image,
+.crossfit-image,
+.boxing-image,
+.hiit-image,
+.banner-card,
+.image,
+.image2
+ {
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease;
+}
+
+.cardio-image:hover,
+.strength-image:hover,
+.yoga-image:hover,
+.crossfit-image:hover,
+.boxing-image:hover,
+.hiit-image:hover,
+.banner-card:hover,
+.image:hover,
+.image2:hover
+{
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+}
+.training-para {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}    
+
+.training-para:hover{
+    color:#ffffff;
+    transform: scale(1.05);
+    text-shadow: 1px 2px 5px gray;
+}
+/*banner*/
+@media screen and (max-width:576px){
+    .banner-card{
+        min-height:45vh;
+        padding:30px;
+    }
+}
+@media screen and (min-width:577px) and (max-width:995px){
+    .banner-card{
+        min-height:55vh;
+        padding:30px;
+    }
+}
+/*Mobile*/
+/* Mobile */
+@media screen and (max-width: 576px) {
+    .workout-session {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* Tablet */
+@media screen and (min-width: 577px) and (max-width: 995px) {
+    .workout-session {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 996px) {
+    .workout-session {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+.booking-button{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+}
+.expert-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Roboto, sans-serif;
+    margin-bottom: 20px;
+    color:#9ACD32;
+    font-size:32px;
+    padding:35px;
+    padding-bottom:30px;
+}
+
+/* Mobile: 1 column */
+.expert-guid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+/* Tablet & Desktop: 2 columns */
+@media screen and (min-width: 577px) {
+    .expert-guid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+.image,
+.image2 {
+    position: relative;
+    height: 375px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    border-radius: 25px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    overflow: hidden;
+}
+
+.image {
+    background-image:
+        linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.1)),
+        url("https://i.pinimg.com/1200x/14/6c/4e/146c4e0b4b965918350a5a12fee65a82.jpg");
+    background-position: center 30%;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+.image2 {
+    background-image:
+        linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.1)),
+        url("https://i.pinimg.com/736x/b0/40/58/b040588a9be61d60418bc5aacc5f6753.jpg");
+    background-position: top 5%;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+.text,
+.text1 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    padding: 10px;
+    font-family: Roboto, sans-serif;
+    color:#ffffff;
+}
+
+.text {
+    font-size:32px;
+}
+
+.text1 {
+    font-size: 32px;
+}
+
+/* Tablet workout session */
+@media screen and (min-width: 577px) and (max-width: 995px) {
+    .workout-session {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+}
+
+/* Desktop workout session */
+@media screen and (min-width: 996px) {
+    .workout-session {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+        box-sizing: border-box;
+        margin: 25px 0;
+        padding: 15px;
+    }
+}
