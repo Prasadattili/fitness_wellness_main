@@ -494,3 +494,171 @@ body {
         height: 170px;
     }
 }
+/* ================= FOOTER ================= */
+
+.site-footer {
+    background: #050805;
+    border-top: 1px solid #222820;
+    padding: 50px 5% 20px;
+}
+
+
+/* Main Footer */
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    padding-bottom: 40px;
+}
+
+
+/* ================= ABOUT ================= */
+
+.footer-about {
+    max-width: 300px;
+}
+
+.footer-about h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer-about h2 span {
+    color: #c7ff27;
+}
+
+.footer-about p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ================= QUICK LINKS ================= */
+/* 
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    color: #c7ff27;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #999;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #c7ff27;
+} */
+
+
+/* ================= FOLLOW US ================= */
+
+.footer-social p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+
+/* Social Icons */
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #444;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #aaa;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    color: #c7ff27;
+    border-color: #c7ff27;
+    transform: translateY(-4px);
+}
+
+
+/* ================= BOTTOM ================= */
+
+/* .footer-bottom {
+    max-width: 1100px;
+    margin: 40px auto 0;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #222820;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    color: #666;
+    font-size: 12px;
+}
+
+.footer-bottom p:last-child {
+    color: #c7ff27;
+    letter-spacing: 1px; */
+
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1000px) {
+
+    .footer-content {
+        gap: 35px;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .site-footer {
+        padding: 40px 25px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+}
