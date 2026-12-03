@@ -245,7 +245,7 @@ body {
 }
 
 
-/*START BUTTON */
+/*Start Button */
 
 .start-button {
 
@@ -303,7 +303,7 @@ body {
 
 }
 /*
-   QUICK FEATURES */
+   Quick Features */
 
 .quick-features {
 
@@ -370,7 +370,7 @@ body {
 
 }
 
-/* STAT CARDS */
+/* Stat Cards */
 
 .stats-card {
 
@@ -586,7 +586,7 @@ background-size: 110% 110%;
 }
 
 
-/* BOTTOM SECTION*/
+/* Bottom Section*/
 
 .bottom-section {
 
@@ -851,7 +851,7 @@ background-size: 110% 110%;
         flex-wrap: wrap;
     }
 }
-/*  FOOTER  */
+/*  Footer  */
 
 .site-footer {
     background: #050805;
