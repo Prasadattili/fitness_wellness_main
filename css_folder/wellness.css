@@ -1,0 +1,505 @@
+
+* {
+   margin:0;
+   padding:0;
+   box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f1e8;
+    color: #30382e;
+}
+
+.wellness-page {
+    width: 100%;
+    background-color: #f3f1e8;
+    padding-bottom: 25px;
+}
+
+.wellness-banner {
+    width: 100%;
+    height: 500px;
+
+    background-image:
+        linear-gradient(rgba(20, 30, 20, 0.65),
+            rgba(20, 30, 20, 0.25)),
+        url("https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/eyugrst07gs5uiwhfumh");
+
+    background-size: cover;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 6px;
+    padding-right: 6%;
+    padding-bottom: 40px;
+    padding-left: 6%;
+    color: white;
+}
+
+.wellness-banner-content {
+    width: 55%;
+    max-width: 550px;
+}
+
+.welcome-text {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #e4e8d9;
+}
+
+.wellness-banner-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.wellness-banner-content h1 span {
+    color: #b4d65c;
+}
+
+.banner-description {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.wellness-button {
+    display: inline-block;
+    background-color: #b4d65c;
+    color: #292725;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+
+    padding-top: 12px;
+    padding-right: 22px;
+    padding-bottom: 12px;
+    padding-left: 22px;
+
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+
+.wellness-button:hover {
+    background-color: #526d36;
+}
+
+.wellness-container {
+    width: 100%;
+    padding: 25px;
+}
+
+.wellness-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+}
+
+.wellness-card {
+    background-color: #f8f7f0;
+    padding: 20px;
+
+    border-radius: 12px;
+
+    border: 1px solid #e6e6d9;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+
+    transition: transform 0.3s;
+}
+
+.wellness-card:hover {
+    transform: translateY(-5px);
+}
+
+.wellness-icon {
+    width: 45px;
+    height: 45px;
+
+    background-color: #30382e;
+    color: white;
+
+    font-size: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    margin-bottom: 12px;
+}
+
+.wellness-card h3 {
+    color: #394b30;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.wellness-card p {
+    color: #62645a;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.wellness-card a {
+    display: inline-block;
+
+    color: #526d36;
+    background-color: #e9efdc;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    padding-top: 8px;
+    padding-right: 13px;
+    padding-bottom: 8px;
+    padding-left: 13px;
+
+    border-radius: 20px;
+
+    transition: background-color 0.3s;
+}
+
+.wellness-card a:hover {
+    background-color: #c8dc9a;
+}
+
+.wellness-information {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+
+    margin-top: 22px;
+}
+
+.mental-wellness {
+    min-height: 250px;
+
+    background-color: #e9eadb;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+.mental-content {
+    width: 55%;
+    padding:20px;
+}
+
+.mental-content h2 {
+    font-size: 22px;
+    color: #394b30;
+    margin-bottom: 10px;
+}
+
+.mental-content p {
+    font-size: 13px;
+    color: #55594d;
+    margin-bottom: 12px;
+}
+
+.mental-content ul {
+    list-style-type: none;
+}
+
+.mental-content li {
+    font-size: 13px;
+    color: #44483d;
+    margin-bottom: 8px;
+}
+
+.mental-content li::before {
+    content: "✔";
+    color: #6e923d;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.learn-button {
+    display: inline-block;
+
+    background-color: #30382e;
+    color: white;
+
+    text-decoration: none;
+    font-size: 12px;
+
+    padding-top: 8px;
+    padding-right: 15px;
+    padding-bottom: 8px;
+    padding-left: 15px;
+
+    border-radius: 20px;
+
+    margin-top: 8px;
+}
+
+.learn-button:hover {
+    background-color: #526d36;
+}
+
+.mental-image {
+    width: 350px;
+    height: 250px;
+}
+
+.mental-image img {
+    width: 100%;
+    height: 100%;
+    padding-right:10px;
+    border-radius: 20px;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+.daily-wellness {
+    min-height: 250px;
+
+    background-color: #e9eadb;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px;
+
+    border-radius: 12px;
+}
+
+.daily-content {
+    width: 55%;
+}
+
+.daily-icon {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.daily-content h2 {
+    font-size: 21px;
+    color: #394b30;
+    margin-bottom: 10px;
+}
+
+.daily-content p {
+    font-size: 13px;
+    color: #55594d;
+    margin-bottom: 12px;
+}
+
+.daily-content ul {
+    list-style-type: none;
+}
+
+.daily-content li {
+    font-size: 13px;
+    color: #44483d;
+    margin-bottom: 8px;
+}
+
+.daily-content li::before {
+    content: "✔";
+    color: #6e923d;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.daily-message {
+    width: 45%;
+    text-align: center;
+}
+
+.daily-message h2 {
+    color: #526d36;
+    font-size: 24px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+
+.wellness-cta {
+    width: 100%;
+
+    min-height: 75px;
+
+    background-color: #292725;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 15px;
+    padding-right: 25px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+
+    margin-top: 20px;
+
+    border-radius: 12px;
+    
+}
+
+.cta-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.trophy-icon {
+    font-size: 25px;
+}
+
+.cta-heading h2 {
+    font-size: 19px;
+    color: white;
+}
+
+.wellness-cta p {
+    font-size: 13px;
+    color: #e2e2d8;
+}
+.cta-button {
+    display: inline-block;
+
+    background-color: #b4d65c;
+    color: #292725;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+
+    padding-top: 11px;
+    padding-right: 20px;
+    padding-bottom: 11px;
+    padding-left: 20px;
+
+    border-radius: 25px;
+
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #d0ec80;
+}
+
+@media screen and (max-width: 900px) {
+
+    .wellness-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wellness-information {
+        grid-template-columns: 1fr;
+    }
+
+    .wellness-banner-content h1 {
+        font-size: 38px;
+    }
+
+    .wellness-cta {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+.wellness-banner {
+    min-height: 300px;
+
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 20px;
+}
+
+.wellness-banner-content {
+        width: 100%;
+    }
+
+.wellness-banner-content h1 {
+        font-size: 32px;
+    }
+
+.wellness-banner-message {
+        display: none;
+    }
+
+.wellness-container {
+     padding-top: 20px;
+     padding-right: 15px;
+     padding-bottom: 0;
+     padding-left: 15px;
+ } 
+
+.wellness-grid {
+    grid-template-columns: 1fr;
+    }
+
+.wellness-information {
+    grid-template-columns: 1fr;
+    }
+
+.mental-wellness {
+    flex-direction: column;
+    }
+
+.mental-content {
+    width: 100%;
+    }
+
+.mental-image {
+    width: 100%;
+    height: 200px;
+    }
+
+.daily-wellness {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    }
+
+.daily-content {
+    width: 100%;
+    }
+
+.daily-message {
+    width: 100%;
+    }
+
+.wellness-cta {
+    flex-direction: column;
+    text-align: center;
+    }
+
+.cta-heading {
+    flex-direction: column;
+    }
+
+}
