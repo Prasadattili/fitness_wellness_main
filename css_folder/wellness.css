@@ -1,7 +1,6 @@
-
 * {
-   margin:0;
-   padding:0;
+   margin: 0;
+   padding: 0;
    box-sizing: border-box;
 }
 
@@ -19,45 +18,29 @@ body {
 }
 
 .navbar {
-
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
     z-index: 1;
     width: 90%;
-
     max-width: 1400px;
-
     margin: auto;
-
     padding: 18px 5px;
-
     display: flex;
-
     align-items: center;
-
     justify-content: space-between;
-
-
 }
+
 .logo-box {
-
     width: 150px;
-
     height: 80px;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     overflow: hidden;
-
     border-radius: 8px;
 }
-
 
 .logo-box img {
     width: 135px;
@@ -69,9 +52,7 @@ body {
     display: flex;
     gap: 38px;
     list-style: none;
-
 }
-
 
 .nav-links a {
     color: #e9e9e9;
@@ -80,36 +61,24 @@ body {
     transition: 0.3s;
 }
 
-
 .nav-links a:hover {
     color: #c7ff27;
 }
 
 .join-button {
-
     display: flex;
-
     align-items: center;
-
     gap: 12px;
-
     padding: 12px 18px;
-
     background: #c7ff27;
-
     color: #10150d;
-
     text-decoration: none;
-
     font-size: 13px;
-
     font-weight: bold;
-
     border-radius: 30px;
-
     transition: 0.3s;
-
 }
+
 .join-button span {
     width: 15px;
     height: 15px;
@@ -119,8 +88,8 @@ body {
     border-radius: 50%;
     background: #10150d;
     color: #c7ff27;
-
 }
+
 .join-button:hover {
     transform: translateY(-3px);
     background: #d9ff70;
@@ -129,20 +98,16 @@ body {
 .wellness-banner {
     width: 100%;
     height: 500px;
-
     background-image:
         linear-gradient(rgba(20, 30, 20, 0.65),
             rgba(20, 30, 20, 0.25)),
         url("https://res.cloudinary.com/lu3kxd5w/image/upload/f_auto,q_auto/fitness5");
-
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding-top: 6px;
     padding-right: 6%;
     padding-bottom: 40px;
@@ -185,12 +150,10 @@ body {
     text-decoration: none;
     font-size: 14px;
     font-weight: bold;
-
     padding-top: 12px;
     padding-right: 22px;
     padding-bottom: 12px;
     padding-left: 22px;
-
     border-radius: 25px;
     transition: background-color 0.3s;
 }
@@ -206,24 +169,17 @@ body {
 
 .wellness-grid {
     width: 100%;
-
     display: grid;
-
     grid-template-columns: repeat(4, 1fr);
-
     gap: 18px;
 }
 
 .wellness-card {
     background-color: #f8f7f0;
     padding: 20px;
-
     border-radius: 12px;
-
     border: 1px solid #e6e6d9;
-
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
-
     transition: transform 0.3s;
 }
 
@@ -234,18 +190,13 @@ body {
 .wellness-icon {
     width: 45px;
     height: 45px;
-
     background-color: #30382e;
     color: white;
-
     font-size: 25px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     border-radius: 50%;
-
     margin-bottom: 12px;
 }
 
@@ -264,22 +215,16 @@ body {
 
 .wellness-card a {
     display: inline-block;
-
     color: #526d36;
     background-color: #e9efdc;
-
     font-size: 13px;
     font-weight: bold;
-
     text-decoration: none;
-
     padding-top: 8px;
     padding-right: 13px;
     padding-bottom: 8px;
     padding-left: 13px;
-
     border-radius: 20px;
-
     transition: background-color 0.3s;
 }
 
@@ -289,33 +234,25 @@ body {
 
 .wellness-information {
     width: 100%;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 18px;
-
     margin-top: 22px;
 }
 
 .mental-wellness {
     min-height: 250px;
-
     background-color: #e9eadb;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     border-radius: 12px;
-
     overflow: hidden;
 }
 
 .mental-content {
     width: 55%;
-    padding:20px;
+    padding: 20px;
 }
 
 .mental-content h2 {
@@ -349,20 +286,15 @@ body {
 
 .learn-button {
     display: inline-block;
-
     background-color: #30382e;
     color: white;
-
     text-decoration: none;
     font-size: 12px;
-
     padding-top: 8px;
     padding-right: 15px;
     padding-bottom: 8px;
     padding-left: 15px;
-
     border-radius: 20px;
-
     margin-top: 8px;
 }
 
@@ -378,23 +310,19 @@ body {
 .mental-image img {
     width: 100%;
     height: 100%;
-    padding-right:10px;
+    padding-right: 10px;
     border-radius: 20px;
-
     object-fit: cover;
     object-position: center;
 }
 
 .daily-wellness {
     min-height: 250px;
-
     background-color: #e9eadb;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding:20px;
-
+    padding: 20px;
     border-radius: 12px;
 }
 
@@ -448,28 +376,20 @@ body {
     line-height: 1.5;
 }
 
-
 .wellness-cta {
     width: 100%;
-
     min-height: 75px;
-
     background-color: #292725;
     color: white;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding-top: 15px;
     padding-right: 25px;
     padding-bottom: 15px;
     padding-left: 25px;
-
     margin-top: 20px;
-
     border-radius: 12px;
-    
 }
 
 .cta-heading {
@@ -491,23 +411,19 @@ body {
     font-size: 13px;
     color: #e2e2d8;
 }
+
 .cta-button {
     display: inline-block;
-
     background-color: #b4d65c;
     color: #292725;
-
     text-decoration: none;
     font-size: 13px;
     font-weight: bold;
-
     padding-top: 11px;
     padding-right: 20px;
     padding-bottom: 11px;
     padding-left: 20px;
-
     border-radius: 25px;
-
     transition: background-color 0.3s;
 }
 
@@ -515,26 +431,7 @@ body {
     background-color: #d0ec80;
 }
 
-@media screen and (max-width: 900px) {
-
-    .wellness-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .wellness-information {
-        grid-template-columns: 1fr;
-    }
-
-    .wellness-banner-content h1 {
-        font-size: 38px;
-    }
-
-    .wellness-cta {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-}
+/* ================= FOOTER ================= */
 
 .site-footer {
     background: #050805;
@@ -542,21 +439,14 @@ body {
     padding: 50px 5% 20px;
 }
 
-
-/* Main Footer */
-
 .footer-content {
     max-width: 1100px;
     margin: auto;
-
     display: flex;
     justify-content: space-between;
     gap: 60px;
     padding-bottom: 40px;
 }
-
-
-/* ================= ABOUT ================= */
 
 .footer-about {
     max-width: 300px;
@@ -578,17 +468,11 @@ body {
     line-height: 1.7;
 }
 
-
-/* ================= FOLLOW US ================= */
-
 .footer-social p {
     color: #777;
     font-size: 13px;
     margin-bottom: 15px;
 }
-
-
-/* Social Icons */
 
 .social-icons {
     display: flex;
@@ -598,17 +482,13 @@ body {
 .social-icon {
     width: 42px;
     height: 42px;
-
     border: 1px solid #444;
     border-radius: 50%;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     color: #aaa;
     text-decoration: none;
-
     transition: 0.3s;
 }
 
@@ -618,79 +498,174 @@ body {
     transform: translateY(-4px);
 }
 
+/* ================= TABLET RESPONSIVE (<= 900px) ================= */
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 14px 5px;
+    }
 
-.wellness-banner {
-    min-height: 300px;
+    .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
 
-    padding-top: 30px;
-    padding-right: 20px;
-    padding-bottom: 30px;
-    padding-left: 20px;
+    .wellness-banner {
+        height: auto;
+        min-height: 460px;
+        padding-top: 115px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .wellness-banner-content {
+        width: 85%;
+    }
+
+    .wellness-banner-content h1 {
+        font-size: 38px;
+    }
+
+    .wellness-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wellness-information {
+        grid-template-columns: 1fr;
+    }
+
+    .mental-image {
+        width: 45%;
+    }
+
+    .wellness-cta {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .footer-content {
+        gap: 32px;
+    }
 }
 
-.wellness-banner-content {
+/* ================= MOBILE RESPONSIVE (<= 600px) ================= */
+
+@media screen and (max-width: 600px) {
+    .navbar {
+        position: relative;
+        width: 100%;
+        background-color: #10150d;
+        padding: 12px 15px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .logo-box {
+        width: 120px;
+        height: 60px;
+    }
+
+    .logo-box img {
+        width: 110px;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 12px 18px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .wellness-banner {
+        height: auto;
+        min-height: 300px;
+        padding: 30px 20px;
+    }
+
+    .wellness-banner-content {
         width: 100%;
     }
 
-.wellness-banner-content h1 {
-        font-size: 32px;
+    .wellness-banner-content h1 {
+        font-size: 30px;
     }
 
-.wellness-banner-message {
+    .wellness-banner-message {
         display: none;
     }
 
-.wellness-container {
-     padding-top: 20px;
-     padding-right: 15px;
-     padding-bottom: 0;
-     padding-left: 15px;
- } 
-
-.wellness-grid {
-    grid-template-columns: 1fr;
+    .wellness-container {
+        padding: 20px 15px 0 15px;
     }
 
-.wellness-information {
-    grid-template-columns: 1fr;
+    .wellness-grid {
+        grid-template-columns: 1fr;
     }
 
-.mental-wellness {
-    flex-direction: column;
+    .wellness-information {
+        grid-template-columns: 1fr;
     }
 
-.mental-content {
-    width: 100%;
+    .mental-wellness {
+        flex-direction: column;
     }
 
-.mental-image {
-    width: 100%;
-    height: 200px;
+    .mental-content {
+        width: 100%;
     }
 
-.daily-wellness {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
+    .mental-image {
+        width: 100%;
+        height: 200px;
     }
 
-.daily-content {
-    width: 100%;
+    .mental-image img {
+        padding-right: 0;
+        border-radius: 0 0 12px 12px;
     }
 
-.daily-message {
-    width: 100%;
+    .daily-wellness {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
     }
 
-.wellness-cta {
-    flex-direction: column;
-    text-align: center;
+    .daily-content {
+        width: 100%;
     }
 
-.cta-heading {
-    flex-direction: column;
+    .daily-message {
+        width: 100%;
     }
 
+    .daily-message h2 {
+        font-size: 20px;
+    }
+
+    .wellness-cta {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 15px;
+    }
+
+    .cta-heading {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .footer-about {
+        max-width: 100%;
+    }
 }
