@@ -30,7 +30,6 @@
 
 .banner-eyebrow {
     display: inline-block;
-    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -38,7 +37,7 @@
     margin-bottom: 8px;
     font-family:Roboto;
     font-size:35px;
-    font-weight:Bold;
+ 
 }
 
 .banner-title {
@@ -69,7 +68,6 @@
     cursor: pointer;
     transition: transform 0.15s ease, opacity 0.15s ease;
     font-family:Roboto;
-    font-weight:bold;
 }
 
 .banner-cta:hover {
@@ -98,6 +96,7 @@
     font-family: Roboto;
     font-size:15px;
     color: #9ACD32;
+    
     box-sizing: border-box;
 
 }
@@ -106,12 +105,12 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    color: #ffffff;
     text-align: center;
     padding: 15px;
     margin: 25px;
     font-size:35px;
     vertical-align: middle;
+    color:black;
 }
 
 .workout-session {
@@ -137,14 +136,11 @@
 }
 .cardio-image {
     width: 100%;
-    height:265px;
-    box-sizing: border-box;
-    border-radius: 15px;
-    background-image: url("https://i.pinimg.com/736x/14/41/f2/1441f213b112b97d62bca12f6e6a0def.jpg");
-    background-repeat: no-repeat;
-    background-size:contain;
-    background-position:center;
-    padding: 20px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    
 }
 
 .cardio-text {
@@ -173,19 +169,16 @@
     border-radius: 15px;
     font-size: 16px;
     font-family: Roboto;
+    font-weight:bold;
     gap: 20px;
 }
 
 .strength-image {
-    background-image: url("https://images.unsplash.com/photo-1605296867724-fa87a8ef53fd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
-    background-size: cover;
-    height: 265px;
     width: 100%;
-    box-sizing: border-box;
-    margin: 25px;
-    padding: 15px;
-    border-radius:15px;
-    background-position:center;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
 }
 
 .strength-text {
@@ -215,26 +208,16 @@
     font-size: 14px;
     font-family: Roboto;
     gap: 20px;
+    font-weight:Bold;
 
 }
 
 .yoga-image {
-    background-image: url("https://i.pinimg.com/736x/cf/64/91/cf6491a140cacd923c238bcb2e83a13f.jpg");
-    background-size: cover;
-    height: 265px;
     width: 100%;
-    box-sizing: border-box;
-    margin: 25px;
-    padding: 15px;
-    border-top-left-radius: 25px;
-    border-top-right-radius: 25px;
-    border-bottom-right-radius: 25px;
-    border-bottom-left-radius: 25px;
-    background-position: center;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-start;
-    position: relative;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
 
 }
 
@@ -275,23 +258,13 @@
 }
 
 .crossfit-image {
-    background-image: url("https://media.gettyimages.com/id/638555932/photo/man-ready-to-exercise-with-kettle-bell.jpg?s=612x612&w=0&k=20&c=P-a8v4vu5Cyxcon-wJGmVt0hXeBN2JTB7JN4b4uek3w=");
-    background-size: cover;
-    height: 265px;
     width: 100%;
-    box-sizing: border-box;
-    margin: 25px;
-    padding:20px;
-    gap:10px;
-    border-top-left-radius: 25px;
-    border-top-right-radius: 25px;
-    border-bottom-right-radius: 25px;
-    border-bottom-left-radius: 25px;
-    background-position: center;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-start;
-    position: relative;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+
+    
 }
 
 .crossfit-text {
@@ -328,22 +301,12 @@
 }
 
 .boxing-image {
-    background-image: url("https://i.pinimg.com/736x/79/a2/91/79a291b837a367736e1374309dd90aeb.jpg");
-    background-size: cover;
-    height: 265px;
-    width: 100%;
-    box-sizing: border-box;
-    margin: 25px;
-    padding: 15px;
-    border-top-left-radius: 25px;
-    border-top-right-radius: 25px;
-    border-bottom-right-radius: 25px;
-    border-bottom-left-radius: 25px;
-    background-position: center;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-start;
-    position: relative;
+     width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+   
 }
 
 .boxing-text {
@@ -376,22 +339,12 @@
     gap: 20px;
 }
 .hiit-image{
-    background-image: url("https://plus.unsplash.com/premium_photo-1682096753944-875d4f37c8d4?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
-    background-size: cover;
-    height: 265px;
     width: 100%;
-    box-sizing: border-box;
-    margin: 25px;
-    padding: 15px;
-    border-top-left-radius: 25px;
-    border-top-right-radius: 25px;
-    border-bottom-right-radius: 25px;
-    border-bottom-left-radius: 25px;
-    background-position: center;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-start;
-    position: relative;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block
+
 }
 .hiit-text{
     display: flex;
@@ -627,5 +580,57 @@
         box-sizing: border-box;
         margin: 25px 0;
         padding: 15px;
+    }
+}
+.workout-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.workout-card {
+    background-color:#000000;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.workout-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.workout-card h2 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.workout-card p {
+    font-size: 16px;
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+
+.workout-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+    .workout-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+    .workout-container {
+        grid-template-columns: 1fr;
     }
 }
